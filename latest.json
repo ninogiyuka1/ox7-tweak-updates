@@ -1,7 +1,7 @@
 {
-    "version":  "2.5.2",
-    "releasedAt":  "2026-12-24T14:04:11.9135197Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.5.2/Ox7.Tweak.exe",
-    "sha256":  "7cf238fa87bda2daec70d21cea8dc452fa9ce743e3b375b81e2c1f3605466b8b",
-    "notes":  "Animierter Dancing Dog (ohne Greenscreen, transparentes APNG) unten in der Sidebar\nEnthaelt Discord-Status \u0027Best Multi Tool\u0027 (v2.5.1)\nEnthaelt Mouse Hub 2.5 (direkte Hardware-DPI, X/Y, LOD \u0026 125-8000 Hz via Logitech HID++ ohne G HUB, universelle Maus-Erkennung, eDPI-Rechner \u0026 Sens-Konverter)\nEnthaelt neuen Uninstaller, stabilen CMD-Auto-Updater \u0026 Was-ist-neu-Popup"
+    "version":  "2.7.1",
+    "releasedAt":  "2026-12-24T19:05:55.6785163Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.7.1/Ox7.Multi.Tool.exe",
+    "sha256":  "79bd78ad44b462b41e1bac809d55c62ffdf0dca14551b80b904015634da0429e",
+    "notes":  "Display Studio Fix: Schluss mit Toast-Spam rechts! Globale Deduplizierung + max. 3 Toasts + Inline-Status im Hardware-Monitor-Bereich\nSchnelleres \u0026 stabileres DDC/CI (Range-Caching, automatischer I2C-Retry, 110ms Debounce, Kontrast getrennt von Helligkeit)\nEchte Monitor-Modellnamen statt \u0027Generic PnP Monitor\u0027 + Monitor-Auswahl (Alle / Monitor 1 / Monitor 2) auch fuer Hardware-Helligkeit\nDebounced Settings-Speicherung fuer fluessigere 60-FPS-Gamma-Slider\nEnthaelt Mouse Hub 2.7 Studio-Upgrade (photorealistische 3D-Maus), Ox7 Multi Tool Branding \u0026 Dancing Dog"
 }
