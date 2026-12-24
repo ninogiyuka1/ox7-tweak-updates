@@ -1,7 +1,7 @@
 {
-    "version":  "2.4.0",
-    "releasedAt":  "2026-12-24T13:32:35.1280208Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.4.0/Ox7.Tweak.exe",
-    "sha256":  "e5a2fa0ce4319d6d9ee4d31041ef3739253faecadd9654e2ad07754f568067aa",
-    "notes":  "Neues Modul: Mouse Hub (wie Logitech G HUB fuer alle Maeuse!)\nErkennt angeschlossene Maus, Marke, Verbindung, VID:PID \u0026 filtert Tastatur-HID automatisch heraus\nEchter Akku-Status \u0026 Polling-Rate-Anzeige via Logitech G HUB \u0026 Windows Battery API\nLive Polling-Rate-Tester (125-8000 Hz mit Graph, Peak, Avg \u0026 Intervall ms)\nLive Klick-Reaktion \u0026 Doppelklick-Bounce-Tester (CPS, Hold ms, Abstand ms)\nLive Klick-Reaktionszeit (DoubleClickSpeed), Speed, Beschleunigung, Scroll-Zeilen \u0026 mouclass-Tweaks"
+    "version":  "2.5.2",
+    "releasedAt":  "2026-12-24T14:04:11.9135197Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.5.2/Ox7.Tweak.exe",
+    "sha256":  "7cf238fa87bda2daec70d21cea8dc452fa9ce743e3b375b81e2c1f3605466b8b",
+    "notes":  "Animierter Dancing Dog (ohne Greenscreen, transparentes APNG) unten in der Sidebar\nEnthaelt Discord-Status \u0027Best Multi Tool\u0027 (v2.5.1)\nEnthaelt Mouse Hub 2.5 (direkte Hardware-DPI, X/Y, LOD \u0026 125-8000 Hz via Logitech HID++ ohne G HUB, universelle Maus-Erkennung, eDPI-Rechner \u0026 Sens-Konverter)\nEnthaelt neuen Uninstaller, stabilen CMD-Auto-Updater \u0026 Was-ist-neu-Popup"
 }
