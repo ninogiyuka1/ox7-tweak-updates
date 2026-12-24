@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "releasedAt": "2026-12-24T11:37:46.795Z",
-  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.2.0/Ox7.Tweak.exe",
-  "sha256": "000811c62eb5a2c422402c1134d53ef900b17d2fa52090a83c4836795b7f6fa7",
-  "notes": "v2.2.0: 5ms Display Studio Engine (Multi-Monitor + RGB), Auto-Updater Fix, Optimizer High/Med/Low Sort & Mouse Catalog"
+  "version": "2.3.4",
+  "releasedAt": "2026-12-24T13:01:32.355Z",
+  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.3.4/Ox7.Tweak.exe",
+  "sha256": "1f00e1b3e1cd1bd7d09813d1e5a9604f172ad3ab3facbcbb905e19dc5f17f54b",
+  "notes": "v2.3.4: Deutlich schnellerer Start (kein Doppel-Entpacken, schnelles ZIP-Unpack, sofortiges Fenster)"
 }
