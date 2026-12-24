@@ -1,7 +1,7 @@
 {
-    "version":  "2.7.1",
-    "releasedAt":  "2026-12-24T19:05:55.6785163Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.7.1/Ox7.Multi.Tool.exe",
-    "sha256":  "79bd78ad44b462b41e1bac809d55c62ffdf0dca14551b80b904015634da0429e",
-    "notes":  "Display Studio Fix: Schluss mit Toast-Spam rechts! Globale Deduplizierung + max. 3 Toasts + Inline-Status im Hardware-Monitor-Bereich\nSchnelleres \u0026 stabileres DDC/CI (Range-Caching, automatischer I2C-Retry, 110ms Debounce, Kontrast getrennt von Helligkeit)\nEchte Monitor-Modellnamen statt \u0027Generic PnP Monitor\u0027 + Monitor-Auswahl (Alle / Monitor 1 / Monitor 2) auch fuer Hardware-Helligkeit\nDebounced Settings-Speicherung fuer fluessigere 60-FPS-Gamma-Slider\nEnthaelt Mouse Hub 2.7 Studio-Upgrade (photorealistische 3D-Maus), Ox7 Multi Tool Branding \u0026 Dancing Dog"
+    "version":  "2.8.0",
+    "releasedAt":  "2026-12-24T20:03:45.2147633Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.8.0/Ox7.Multi.Tool.exe",
+    "sha256":  "0d71d947a6987ac6283dbf7a3f22354a46f30d9b24ec5d41ff2beed39b365ae1",
+    "notes":  "5 NEUE PRO-MODULE (jetzt 35 Module!):\n1. Keyboard Hub: Echte Tastatur-Erkennung, Live-NKRO-Key-Tester, Bounce/Chatter-Check, Repeat-Delay/Speed, kbdclass \u0026 Win-Taste-Sperre\n2. Controller Hub: Xbox/PS/Switch-Erkennung, Stick-Drift \u0026 Deadzone-Analyzer, Trigger, Button-Tester, Polling \u0026 Vibration\n3. Ping- \u0026 Bufferbloat-Monitor: EU-Server-Graph, Jitter, Packet-Loss \u0026 echter Idle-vs-Last-Bufferbloat-Test (Note A+ bis D)\n4. GPU Shader-Cache Cleaner: NVIDIA DXCache/GLCache, AMD, Intel \u0026 DirectX D3DSCache inkl. Esports-Guide\n5. Gaming Runtimes \u0026 Treiber-Check: VC++, .NET 8, DirectX Legacy, WebView2, GPU-Treiber-Alter \u0026 1-Klick-winget-Install"
 }
