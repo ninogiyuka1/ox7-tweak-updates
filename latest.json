@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "releasedAt": "2026-12-24T02:58:39.113Z",
-  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.1.0/Ox7.Tweak.exe",
-  "sha256": "72557127f39c1eebc1451ac6b0fd707565228cfb56c6d13d8e42c3a3d970368b",
-  "notes": "v2.1.0: Discord Cleaner, Optimization Score (0-100%), Treiber/BIOS Health-Check & gesperrte Settings"
+  "version": "2.2.0",
+  "releasedAt": "2026-12-24T11:37:46.795Z",
+  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.2.0/Ox7.Tweak.exe",
+  "sha256": "000811c62eb5a2c422402c1134d53ef900b17d2fa52090a83c4836795b7f6fa7",
+  "notes": "v2.2.0: 5ms Display Studio Engine (Multi-Monitor + RGB), Auto-Updater Fix, Optimizer High/Med/Low Sort & Mouse Catalog"
 }
