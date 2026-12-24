@@ -1,0 +1,379 @@
+{
+  "updatedAt": "2026-12-24T01:43:41.819Z",
+  "spotifyPresets": [
+    {
+      "id": "clean-bass-wave",
+      "cat": "yours",
+      "name": "Clean Bass Wave",
+      "tag": "Preset 1",
+      "desc": "Starker Bass, abgesenkte Tief-Mitten, klare Stimmen & weiche Höhen.",
+      "bands": [
+        9.7,
+        6.9,
+        -6,
+        2.9,
+        -7.5,
+        0
+      ]
+    },
+    {
+      "id": "bass-punch-smooth",
+      "cat": "yours",
+      "name": "Bass Punch (Smooth)",
+      "tag": "Preset 2",
+      "desc": "Wie Preset 1, jedoch leicht wärmere Mitten & etwas mehr Präsenz.",
+      "bands": [
+        9.7,
+        7.2,
+        -5.5,
+        3.1,
+        -7.5,
+        0
+      ]
+    },
+    {
+      "id": "boosted-warmth",
+      "cat": "yours",
+      "name": "Boosted Warmth",
+      "tag": "Preset 3",
+      "desc": "Ausgewogener, lauter Allround-Boost mit vollen Bässen und brillanten Höhen.",
+      "bands": [
+        9.5,
+        6.5,
+        2.9,
+        3.7,
+        2.9,
+        9.6
+      ]
+    },
+    {
+      "id": "deep-v-shape",
+      "cat": "yours",
+      "name": "Deep V-Shape",
+      "tag": "Preset 4",
+      "desc": "Druckvoller Doppel-Bass, abgesenkte Mitten und klare Höhen.",
+      "bands": [
+        9,
+        9,
+        0,
+        -7.3,
+        -5.5,
+        5.8
+      ]
+    },
+    {
+      "id": "max-punch-air",
+      "cat": "yours",
+      "name": "Max Punch & Air",
+      "tag": "Preset 5",
+      "desc": "Maximaler Druck von 60–400Hz, tiefer 1KHz-Cut & maximale Brillanz.",
+      "bands": [
+        9.8,
+        9,
+        9.8,
+        -7.3,
+        -0.4,
+        9.8
+      ]
+    },
+    {
+      "id": "spatial-8d",
+      "cat": "spatial",
+      "name": "8D Spatial Vibe",
+      "tag": "8D",
+      "desc": "Luftige Raum-Kurve mit weitem Sub-Fundament, offenen Mitten & klaren Höhen.",
+      "bands": [
+        8,
+        4.5,
+        -4.5,
+        -1.5,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "spatial-16d",
+      "cat": "spatial",
+      "name": "16D Immersion",
+      "tag": "16D",
+      "desc": "Tiefer Surround-Eindruck mit starkem Sub, breitem Dip & schimmernder Air.",
+      "bands": [
+        10,
+        6,
+        -6.5,
+        -3.5,
+        6.5,
+        11.5
+      ]
+    },
+    {
+      "id": "spatial-32d",
+      "cat": "spatial",
+      "name": "32D Ultra Wide",
+      "tag": "32D",
+      "desc": "Maximale Räumlichkeit durch tief abgesenkte Mitten und voll geöffnete Ränder.",
+      "bands": [
+        11,
+        7,
+        -8,
+        -5,
+        7.5,
+        12
+      ]
+    },
+    {
+      "id": "dolby-atmos",
+      "cat": "spatial",
+      "name": "Dolby Atmos Style",
+      "tag": "Atmos",
+      "desc": "Kino-Sound: warmes Bass-Fundament, kontrollierte Mitten & seidige Brillanz.",
+      "bands": [
+        7.5,
+        5,
+        -2,
+        1.5,
+        4.5,
+        8.5
+      ]
+    },
+    {
+      "id": "concert-hall",
+      "cat": "spatial",
+      "name": "Concert Hall Live",
+      "tag": "Hall",
+      "desc": "Offene Live-Bühne mit natürlicher Hall-Charakteristik und breitem Raumklang.",
+      "bands": [
+        6,
+        3,
+        1.5,
+        -2.5,
+        3.5,
+        7.5
+      ]
+    },
+    {
+      "id": "phonk-drift",
+      "cat": "bass",
+      "name": "Phonk / Drift Boost",
+      "tag": "Phonk",
+      "desc": "Brutaler 808-Kick, knackige Höhen für Cowbells & abgesenkte Dröhn-Mitten.",
+      "bands": [
+        11.5,
+        8,
+        -4,
+        3.5,
+        6,
+        10.5
+      ]
+    },
+    {
+      "id": "extreme-sub",
+      "cat": "bass",
+      "name": "Deep Sub Bass Max",
+      "tag": "Bass+",
+      "desc": "Maximaler Tiefbass (+12 dB) für Hip-Hop, Bass-Boosted & Subwoofer.",
+      "bands": [
+        12,
+        9.5,
+        1.5,
+        -2,
+        1,
+        3.5
+      ]
+    },
+    {
+      "id": "trap-808",
+      "cat": "bass",
+      "name": "Trap & 808 Punch",
+      "tag": "Trap",
+      "desc": "Trockener, satter 808-Punch kombiniert mit sauberen Hi-Hats.",
+      "bands": [
+        10.5,
+        8,
+        -3,
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "club-car",
+      "cat": "bass",
+      "name": "Club / Car Audio",
+      "tag": "Club",
+      "desc": "Druckvoller Disco- & Auto-Anlagen-Sound für maximale Lautheit.",
+      "bands": [
+        10,
+        7,
+        -2.5,
+        0.5,
+        4,
+        9
+      ]
+    },
+    {
+      "id": "edm-festival",
+      "cat": "music",
+      "name": "EDM / Festival",
+      "tag": "EDM",
+      "desc": "Energische Drops, saubere Synths und brillante Höhen ohne Schärfe.",
+      "bands": [
+        8.5,
+        5.5,
+        -1,
+        2.5,
+        5,
+        8.5
+      ]
+    },
+    {
+      "id": "hiphop-rap",
+      "cat": "music",
+      "name": "Hip-Hop / Rap",
+      "tag": "Rap",
+      "desc": "Warmer Beat mit klaren Vocals und runden Höhen.",
+      "bands": [
+        7.5,
+        5,
+        0.5,
+        1.5,
+        -1,
+        4
+      ]
+    },
+    {
+      "id": "rock-guitar",
+      "cat": "music",
+      "name": "Rock / Guitar",
+      "tag": "Rock",
+      "desc": "Präsente E-Gitarren, satter Schlagzeug-Kick und offene Becken.",
+      "bands": [
+        5.5,
+        3.5,
+        -2.5,
+        2,
+        5.5,
+        7
+      ]
+    },
+    {
+      "id": "acoustic-chill",
+      "cat": "music",
+      "name": "Acoustic & Chill",
+      "tag": "Chill",
+      "desc": "Warm, natürlich und angenehm für Akustik, Lo-Fi & entspanntes Hören.",
+      "bands": [
+        3,
+        1.5,
+        2,
+        3.5,
+        2.5,
+        4.5
+      ]
+    },
+    {
+      "id": "nightcore-bright",
+      "cat": "music",
+      "name": "Nightcore / Bright",
+      "tag": "Bright",
+      "desc": "Heller, spritziger Klang mit Extra-Kick und strahlenden Höhen.",
+      "bands": [
+        4.5,
+        2,
+        -1.5,
+        3,
+        6.5,
+        11
+      ]
+    },
+    {
+      "id": "late-night",
+      "cat": "music",
+      "name": "Late Night Soft",
+      "tag": "Soft",
+      "desc": "Entlastet die Ohren abends: gedämpfte Schärfe bei leichtem Warm-Bass.",
+      "bands": [
+        2.5,
+        1.5,
+        0,
+        -2,
+        -3.5,
+        -4.5
+      ]
+    },
+    {
+      "id": "gaming-footsteps",
+      "cat": "clarity",
+      "name": "Gaming / Footsteps",
+      "tag": "Gaming",
+      "desc": "Weniger dröhnender Bass, dafür extrem klare Schritte & Details.",
+      "bands": [
+        -4.5,
+        -2,
+        2.5,
+        5.5,
+        7.5,
+        4.5
+      ]
+    },
+    {
+      "id": "vocal-podcast",
+      "cat": "clarity",
+      "name": "Vocal & Podcast Crisp",
+      "tag": "Voice",
+      "desc": "Hebt Stimmen sauber hervor und reduziert tiefe Hintergrund-Geräusche.",
+      "bands": [
+        -3,
+        -1,
+        3.5,
+        6.5,
+        5,
+        2
+      ]
+    }
+  ],
+  "socials": {
+    "main": [
+      {
+        "title": "TikTok · @g1yuka",
+        "url": "https://www.tiktok.com/@g1yuka",
+        "domain": "tiktok.com"
+      },
+      {
+        "title": "YouTube · @Giyuka",
+        "url": "https://www.youtube.com/@Giyuka",
+        "domain": "youtube.com"
+      },
+      {
+        "title": "Twitch · sv7nino",
+        "url": "https://www.twitch.tv/sv7nino",
+        "domain": "twitch.tv"
+      },
+      {
+        "title": "Konect · 2cnino",
+        "url": "https://konect.gg/2cnino",
+        "domain": "konect.gg"
+      }
+    ],
+    "duo": [
+      {
+        "title": "TikTok · @sv7topic",
+        "url": "https://www.tiktok.com/@sv7topic",
+        "domain": "tiktok.com"
+      }
+    ],
+    "projects": [
+      {
+        "title": "fischertweak.com",
+        "url": "https://fischertweak.com/",
+        "domain": "fischertweak.com"
+      },
+      {
+        "title": "Discord · bestmacro",
+        "url": "https://discord.gg/bestmacro",
+        "domain": "discord.com"
+      }
+    ]
+  },
+  "announcement": null
+}
