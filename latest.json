@@ -1,7 +1,7 @@
 {
-  "version": "2.3.4",
-  "releasedAt": "2026-12-24T13:01:32.355Z",
-  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.3.4/Ox7.Tweak.exe",
-  "sha256": "1f00e1b3e1cd1bd7d09813d1e5a9604f172ad3ab3facbcbb905e19dc5f17f54b",
-  "notes": "v2.3.4: Deutlich schnellerer Start (kein Doppel-Entpacken, schnelles ZIP-Unpack, sofortiges Fenster)"
+    "version":  "2.3.6",
+    "releasedAt":  "2026-12-24T13:18:08.1328972Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.3.6/Ox7.Tweak.exe",
+    "sha256":  "4e843973e76d51e834df6213a84bb971a9dd2ccd74ba0e5f12e1cc8e47dbf6d3",
+    "notes":  "Neues Was-ist-neu Popup erscheint automatisch nach jedem Update-Neustart\nZuverlaessiger Auto-Updater mit sichtbarem Statusfenster, Dateigroessen-Check \u0026 automatischem Neustart\nDeutlich schnellerer App-Start (kein doppeltes Entpacken, schnelles ZIP-Unpack)\nNetwork Map: neue 2D-Server-Radar-Weltkarte links + 3D-Weltkugel rechts\nDisplay Studio: neue 4-5 ms Live-Engine fuer alle Monitore + RGB-Kalibrierung\nOptimizer Catalog sortiert nach High -\u003e Medium -\u003e Low + neuer Mouse-Catalog"
 }
