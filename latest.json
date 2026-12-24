@@ -1,7 +1,7 @@
 {
-    "version":  "2.3.6",
-    "releasedAt":  "2026-12-24T13:18:08.1328972Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.3.6/Ox7.Tweak.exe",
-    "sha256":  "4e843973e76d51e834df6213a84bb971a9dd2ccd74ba0e5f12e1cc8e47dbf6d3",
-    "notes":  "Neues Was-ist-neu Popup erscheint automatisch nach jedem Update-Neustart\nZuverlaessiger Auto-Updater mit sichtbarem Statusfenster, Dateigroessen-Check \u0026 automatischem Neustart\nDeutlich schnellerer App-Start (kein doppeltes Entpacken, schnelles ZIP-Unpack)\nNetwork Map: neue 2D-Server-Radar-Weltkarte links + 3D-Weltkugel rechts\nDisplay Studio: neue 4-5 ms Live-Engine fuer alle Monitore + RGB-Kalibrierung\nOptimizer Catalog sortiert nach High -\u003e Medium -\u003e Low + neuer Mouse-Catalog"
+    "version":  "2.4.0",
+    "releasedAt":  "2026-12-24T13:32:35.1280208Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.4.0/Ox7.Tweak.exe",
+    "sha256":  "e5a2fa0ce4319d6d9ee4d31041ef3739253faecadd9654e2ad07754f568067aa",
+    "notes":  "Neues Modul: Mouse Hub (wie Logitech G HUB fuer alle Maeuse!)\nErkennt angeschlossene Maus, Marke, Verbindung, VID:PID \u0026 filtert Tastatur-HID automatisch heraus\nEchter Akku-Status \u0026 Polling-Rate-Anzeige via Logitech G HUB \u0026 Windows Battery API\nLive Polling-Rate-Tester (125-8000 Hz mit Graph, Peak, Avg \u0026 Intervall ms)\nLive Klick-Reaktion \u0026 Doppelklick-Bounce-Tester (CPS, Hold ms, Abstand ms)\nLive Klick-Reaktionszeit (DoubleClickSpeed), Speed, Beschleunigung, Scroll-Zeilen \u0026 mouclass-Tweaks"
 }
