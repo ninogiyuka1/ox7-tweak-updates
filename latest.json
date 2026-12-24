@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "releasedAt": "2026-12-24T02:02:41.737Z",
-  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.0.0/Ox7.Tweak.exe",
-  "sha256": "0047a9b393ab5fdc0c8b0e346c3dc0339b029d5d761fafccf176e414a04d9400",
-  "notes": "Ox7 Tweak v2.0.0 — Spotify Presets (22), Discord RPC & Live-Updates"
+  "version": "2.1.0",
+  "releasedAt": "2026-12-24T02:58:39.113Z",
+  "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.1.0/Ox7.Tweak.exe",
+  "sha256": "72557127f39c1eebc1451ac6b0fd707565228cfb56c6d13d8e42c3a3d970368b",
+  "notes": "v2.1.0: Discord Cleaner, Optimization Score (0-100%), Treiber/BIOS Health-Check & gesperrte Settings"
 }
