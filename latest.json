@@ -1,7 +1,7 @@
 {
-    "version":  "2.11.1",
-    "releasedAt":  "2026-12-24T20:25:30.3666274Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.11.1/Ox7.Multi.Tool.exe",
-    "sha256":  "350f015d4621855b30258bee5d02234bc44ae54393deb3261ca2796c52addd9a",
-    "notes":  "Wichtige Funktions-Fixes fuer alle neuen Module:\n1. Theme-Wechsler gefixt (.nav.active, Buttons, Checkboxes, Tabs, Progress-Bars \u0026 Live-Dot reagieren jetzt komplett live)\n2. Dead-Pixel-Test im Display Studio rendert jetzt per React Portal ueber der gesamten App (echtes Vollbild)\n3. Audio Hub zeigt jetzt echte Headset- \u0026 Mikrofon-Namen (z.B. HyperX QuadCast 2) + Electron erlaubt Mikrofon-Zugriff sauber fuer den Live-Pegel-Test\n4. Alle 168 IPC-Verbindungen geprueft (0 fehlend, 0 Syntaxfehler)"
+    "version":  "2.13.1",
+    "releasedAt":  "2026-12-25T00:47:13.3322797Z",
+    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.13.1/Ox7.Multi.Tool.exe",
+    "sha256":  "9c6fff4be1495a67b43e2ef63bf6538fa60abfda724ca5a4e1c6cc687f6a2766",
+    "notes":  "SMART TRACKING: Photorealistisches Seitenansichts-Render der Gaming-Maus (mit Seitentasten, Scrollrad, PTFE-Skates, Gradient-Laser-Kegel \u0026 Glow auf dem Mauspad) statt einfachem SVG\nEnthaelt alle 36 Module inkl. verbessertem Smart Tracking (Mauspad-Presets, Auto-Entsperren \u0026 Live-Oberflaechen-Check), Audio Hub, Monitor-Tests \u0026 Live-Themes"
 }
