@@ -1,7 +1,7 @@
 {
-    "version":  "2.13.1",
-    "releasedAt":  "2026-12-25T00:47:13.3322797Z",
-    "downloadUrl":  "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.13.1/Ox7.Multi.Tool.exe",
-    "sha256":  "9c6fff4be1495a67b43e2ef63bf6538fa60abfda724ca5a4e1c6cc687f6a2766",
-    "notes":  "SMART TRACKING: Photorealistisches Seitenansichts-Render der Gaming-Maus (mit Seitentasten, Scrollrad, PTFE-Skates, Gradient-Laser-Kegel \u0026 Glow auf dem Mauspad) statt einfachem SVG\nEnthaelt alle 36 Module inkl. verbessertem Smart Tracking (Mauspad-Presets, Auto-Entsperren \u0026 Live-Oberflaechen-Check), Audio Hub, Monitor-Tests \u0026 Live-Themes"
+    "version": "2.15.1",
+    "releasedAt": "2026-12-26T00:06:00.0000000Z",
+    "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.15.1/Ox7.Multi.Tool.exe",
+    "sha256": "6ac920f26c24ef78af3a66bb480d228b9038a7d61e4792040032adcad6d3db9d",
+    "notes": "WALLPAPER ENGINE FIX (v2.15.1): Veraltete Monitor-IDs werden automatisch auf Alle Monitore zurueckgesetzt (sanitizeTargetDisplay), Z-Order-Watchdog (alle 6s) haelt Live-Wallpaper dauerhaft hinter den Desktop-Icons, applyLock verhindert Race-Conditions bei Doppelklick, autoplay-policy fuer sofortigen Video-Start & Warten auf erstes Video-Frame vor SetParent\nZusaetzlich: Desktop-Peek Button immer direkt neben Live setzen & detailliertes Wallpaper-Logging in log.txt"
 }
