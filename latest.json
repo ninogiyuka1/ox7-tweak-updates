@@ -1,7 +1,7 @@
 {
-    "version": "2.15.7",
-    "releasedAt": "2026-12-29T00:12:00.0000000Z",
-    "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.15.7/Ox7.Multi.Tool.exe",
-    "sha256": "118f3fb77543570f3e7bef2812b571d4c395a63e2b2e2c0cd7c1146560020449",
-    "notes": "WALLPAPER ENGINE UPDATE (v2.15.7): +9 neue Wallpaper hinzugefuegt — jetzt insgesamt 70 eingebaute Wallpaper (64 Bilder + 6 Live-Videos)!\nNeu: Shadow Halo, Wallhack Grid, Wallhack Minimal, Night Pool, Snow Peak, Cash Stack, Ghostface DBD, Velvet Gaze & Glasses Wink"
+    "version": "2.17.0",
+    "releasedAt": "2026-12-29T18:52:00.0000000Z",
+    "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.17.0/Ox7.Multi.Tool.exe",
+    "sha256": "de45ccca1fec5606305545dd519847fd7b8762399d26f0af6b8d89ec78d4ad5a",
+    "notes": "DISPLAY STUDIO PRO UPDATE (v2.17.0): Auto-Game-Vibrance, In-Game Hotkey & 5x5-Farbmatrix!\n• Auto-Game-Vibrance (wie VibranceGUI): erkennt aktive Spiele automatisch (Valorant, CS2, Fortnite, Apex, Warzone, Rust, R6, Rocket League uvm. + eigene .exe / laufende App) und schaltet bei Alt-Tab sofort zurück auf den Desktop-Wert\n• Globaler In-Game Hotkey (Alt+Shift+V / Ctrl+Alt+V / Alt+F3 / Alt+Shift+C) zum Sofort-Toggle zwischen Desktop & Gaming-Boost mitten im Spiel\n• Erweiterte 5x5-Farbmatrix: Farbstärke (0–200%), Farb-Pop / Kontrast (-25 bis +40) und Farbwinkel / Hue Shift (-45° bis +45°)\n• Interaktive Vorher/Nachher Split-Vorschau (Trennlinie ziehbar) + 3s Live-Test Button + Monitor-GPU-Anzeige\n• Neue Pro-Game-Presets: Valorant Pop, CS2 Visibility, Fortnite Vibrant, Warzone Dark Spotter, Apex Clarity & Rust Night-Eye"
 }
