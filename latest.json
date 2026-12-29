@@ -1,7 +1,7 @@
 {
-    "version": "2.15.1",
-    "releasedAt": "2026-12-26T00:06:00.0000000Z",
-    "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.15.1/Ox7.Multi.Tool.exe",
-    "sha256": "6ac920f26c24ef78af3a66bb480d228b9038a7d61e4792040032adcad6d3db9d",
-    "notes": "WALLPAPER ENGINE FIX (v2.15.1): Veraltete Monitor-IDs werden automatisch auf Alle Monitore zurueckgesetzt (sanitizeTargetDisplay), Z-Order-Watchdog (alle 6s) haelt Live-Wallpaper dauerhaft hinter den Desktop-Icons, applyLock verhindert Race-Conditions bei Doppelklick, autoplay-policy fuer sofortigen Video-Start & Warten auf erstes Video-Frame vor SetParent\nZusaetzlich: Desktop-Peek Button immer direkt neben Live setzen & detailliertes Wallpaper-Logging in log.txt"
+    "version": "2.15.7",
+    "releasedAt": "2026-12-29T00:12:00.0000000Z",
+    "downloadUrl": "https://github.com/ninogiyuka1/ox7-tweak-updates/releases/download/v2.15.7/Ox7.Multi.Tool.exe",
+    "sha256": "118f3fb77543570f3e7bef2812b571d4c395a63e2b2e2c0cd7c1146560020449",
+    "notes": "WALLPAPER ENGINE UPDATE (v2.15.7): +9 neue Wallpaper hinzugefuegt — jetzt insgesamt 70 eingebaute Wallpaper (64 Bilder + 6 Live-Videos)!\nNeu: Shadow Halo, Wallhack Grid, Wallhack Minimal, Night Pool, Snow Peak, Cash Stack, Ghostface DBD, Velvet Gaze & Glasses Wink"
 }
